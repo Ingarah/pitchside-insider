@@ -19,3 +19,13 @@
   }
   setInterval(tick, 60000);
 })();
+
+// Score bar arrows
+document.querySelectorAll('.scorebar').forEach(function (bar) {
+  var track = bar.querySelector('.scorebar-track');
+  bar.querySelectorAll('.sb-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      track.scrollBy({ left: Number(b.dataset.dir) * track.clientWidth * 0.8 });
+    });
+  });
+});
