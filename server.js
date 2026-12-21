@@ -6,6 +6,7 @@ const path = require('path');
 const espn = require('./lib/espn');
 const view = require('./lib/render');
 const bm = require('./lib/bookmakers');
+const tips = require('./lib/tips');
 
 const PORT = Number(process.env.PORT || 3000);
 const PER_PAGE = 24;
@@ -33,10 +34,11 @@ async function route(req, res) {
   const leagues = espn.LEAGUES;
 
   if (p === '/') {
-    const [news, scores] = await Promise.all([espn.allNews(), espn.allScores()]);
-    return send(res, 200, view.home({ news, scores, leagues, bookmakers: bm.all() }));
+    const [news, scores, tipsToday] = await Promise.all([espn.allNews(), espn.allScores(), tips.superiorToday().catch(() => null)]);
+    return send(res, 200, view.home({ news, scores, leagues, bookmakers: bm.all(), tipsToday }));
   }
 
+  if (p === '/tips') return send(res, 200, view.tipsPage({ tips: await tips.all(), bookmakers: bm.all(), leagues }), undefined, 300);
   if (p === '/bookmakers') return send(res, 200, view.bookmakersPage({ bookmakers: bm.all(), leagues }), undefined, 300);
   if (/^\/bookmakers\/[a-z0-9-]+$/.test(p)) {
     const b = bm.find(p.split('/')[2]);

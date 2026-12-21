@@ -8,11 +8,33 @@
       "country": "Zambia",
       "currency": "ZMW",
       "logo": "",
-      "mark": { "bg": "#171717", "parts": [{ "t": "mansa", "c": "#FFFFFF" }, { "t": "play", "c": "#F2C230" }] },
+      "mark": {
+        "bg": "#171717",
+        "parts": [
+          {
+            "t": "mansa",
+            "c": "#FFFFFF"
+          },
+          {
+            "t": "play",
+            "c": "#F2C230"
+          }
+        ]
+      },
       "offer": "100% welcome bonus up to ZMW 20,000",
       "offerNote": "On your first deposit. New customers only. T&Cs apply.",
-      "highlights": ["50% daily cashback", "Cash out up to ZMW 500,000", "Bets from ZMW 1"],
-      "products": ["Football & 5 more sports", "Live betting", "Casino", "Aviator", "Virtuals"],
+      "highlights": [
+        "50% daily cashback",
+        "Cash out up to ZMW 500,000",
+        "Bets from ZMW 1"
+      ],
+      "products": [
+        "Football & 5 more sports",
+        "Live betting",
+        "Casino",
+        "Aviator",
+        "Virtuals"
+      ],
       "payments": "Instant deposits and withdrawals",
       "minStake": "ZMW 1",
       "app": "Mobile website",
@@ -25,8 +47,16 @@
         "The sportsbook covers football, basketball, tennis, cricket, rugby and esports, with live betting and cash out up to ZMW 500,000. Away from sport there is a full casino, Aviator, virtuals and a weekly casino jackpot of ZMW 1,000,000 with spins from ZMW 2.",
         "Bets start from just ZMW 1, which makes it easy to try. The site works on desktop and phone without an app download."
       ],
-      "pros": ["Large 100% first-deposit match", "Daily cashback and multibet boost", "Very low minimum stake"],
-      "cons": ["Zambia only", "No dedicated app listed", "Licence details not shown on the homepage"]
+      "pros": [
+        "Large 100% first-deposit match",
+        "Daily cashback and multibet boost",
+        "Very low minimum stake"
+      ],
+      "cons": [
+        "Zambia only",
+        "No dedicated app listed",
+        "Licence details not shown on the homepage"
+      ]
     },
     {
       "id": "odibets",
@@ -35,11 +65,33 @@
       "country": "Kenya",
       "currency": "KES",
       "logo": "",
-      "mark": { "bg": "#119B0A", "parts": [{ "t": "odi", "c": "#FFFFFF" }, { "t": "bets", "c": "#FFE600" }] },
+      "mark": {
+        "bg": "#119B0A",
+        "parts": [
+          {
+            "t": "odi",
+            "c": "#FFFFFF"
+          },
+          {
+            "t": "bets",
+            "c": "#FFE600"
+          }
+        ]
+      },
       "offer": "Lost your first bet? Get up to KES 200 back",
       "offerNote": "Refunded as a bonus on your first sports bet. T&Cs apply.",
-      "highlights": ["5% weekly cashback", "Daily deposit bonus from KES 49", "Lightweight 2MB app"],
-      "products": ["Sports & live betting", "OdiLeague virtuals", "Aviator & crash games", "Casino", "Jackpot"],
+      "highlights": [
+        "5% weekly cashback",
+        "Daily deposit bonus from KES 49",
+        "Lightweight 2MB app"
+      ],
+      "products": [
+        "Sports & live betting",
+        "OdiLeague virtuals",
+        "Aviator & crash games",
+        "Casino",
+        "Jackpot"
+      ],
       "payments": "M-Pesa",
       "minStake": "",
       "app": "Lightweight 2MB app",
@@ -52,8 +104,15 @@
         "The sportsbook runs hundreds of football matches a day plus tennis, basketball, rugby, cricket and more, with live in-play betting and a 2UP market that pays out if your team goes two goals ahead. OdiLeague, its own virtual football league, is a fan favourite, alongside Aviator, JetX and a big casino lobby.",
         "The 2MB Android app is built for Kenyan phones and data bundles, and there is always a seasonal promotion running, from Aviator jackpots to EPL matchday prizes."
       ],
-      "pros": ["Lost first bet refund for new players", "Weekly cashback", "Very light app"],
-      "cons": ["Welcome offer is small", "Busy homepage"]
+      "pros": [
+        "Lost first bet refund for new players",
+        "Weekly cashback",
+        "Very light app"
+      ],
+      "cons": [
+        "Welcome offer is small",
+        "Busy homepage"
+      ]
     },
     {
       "id": "betika",
@@ -62,11 +121,28 @@
       "country": "Kenya",
       "currency": "KES",
       "logo": "https://www.betika.com/en-ke/static/images/logo-small.png",
-      "mark": { "bg": "#23313D", "parts": [{ "t": "betika", "c": "#FFFFFF" }] },
+      "mark": {
+        "bg": "#23313D",
+        "parts": [
+          {
+            "t": "betika",
+            "c": "#FFFFFF"
+          }
+        ]
+      },
       "offer": "Jackpots, multibets & crash games",
       "offerNote": "Check Betika's promotions page for the current offer. T&Cs apply.",
-      "highlights": ["Fast deposits, instant withdrawals", "Jackpot and multibet markets", "iOS app and mobile site"],
-      "products": ["Sports & live betting", "Jackpot", "Crash games", "Casino"],
+      "highlights": [
+        "Fast deposits, instant withdrawals",
+        "Jackpot and multibet markets",
+        "iOS app and mobile site"
+      ],
+      "products": [
+        "Sports & live betting",
+        "Jackpot",
+        "Crash games",
+        "Casino"
+      ],
       "payments": "Fast deposits and instant withdrawals",
       "minStake": "",
       "app": "iOS app and mobile site",
@@ -79,8 +155,14 @@
         "The site promises fast deposits and instant withdrawals, and you can bet on the mobile site or through the iOS app.",
         "Betika's offers change often, so check its promotions page before you sign up to see what is running."
       ],
-      "pros": ["Big jackpot markets", "Instant withdrawals", "Well-known brand"],
-      "cons": ["No welcome offer shown on the homepage"]
+      "pros": [
+        "Big jackpot markets",
+        "Instant withdrawals",
+        "Well-known brand"
+      ],
+      "cons": [
+        "No welcome offer shown on the homepage"
+      ]
     },
     {
       "id": "pamojabet",
@@ -89,11 +171,35 @@
       "country": "Kenya",
       "currency": "KES",
       "logo": "",
-      "mark": { "bg": "#008751", "parts": [{ "t": "Pamoja", "c": "#FFD400", "i": true }, { "t": "BET", "c": "#FFFFFF", "i": true }] },
+      "mark": {
+        "bg": "#008751",
+        "parts": [
+          {
+            "t": "Pamoja",
+            "c": "#FFD400",
+            "i": true
+          },
+          {
+            "t": "BET",
+            "c": "#FFFFFF",
+            "i": true
+          }
+        ]
+      },
       "offer": "New customer free bet + free deposits & withdrawals",
       "offerNote": "New customers only. T&Cs apply.",
-      "highlights": ["1000% multibet win boost", "30% casino cashback", "KES 50 app download bonus"],
-      "products": ["Football & 20+ sports", "Live betting & cash out", "Aviator & crash games", "Casino", "Pamoja League virtuals"],
+      "highlights": [
+        "1000% multibet win boost",
+        "30% casino cashback",
+        "KES 50 app download bonus"
+      ],
+      "products": [
+        "Football & 20+ sports",
+        "Live betting & cash out",
+        "Aviator & crash games",
+        "Casino",
+        "Pamoja League virtuals"
+      ],
       "payments": "M-Pesa (free deposits and withdrawals)",
       "minStake": "KES 10",
       "app": "App available (KES 50 download bonus)",
@@ -106,8 +212,15 @@
         "The sportsbook covers football and more than 20 other sports with live betting and cash out. There is also Aviator, JetX, Aviatrix and other crash games, a slots lobby, and Pamoja League, a virtual football league with a match every two minutes.",
         "PamojaBet is run by Zumandu Limited and licensed by the Gaming Regulatory Authority of Kenya (licence PG-0001347). Stakes start at KES 10, and downloading the app earns a KES 50 bonus."
       ],
-      "pros": ["Free M-Pesa deposits and withdrawals", "Clearly licensed in Kenya", "Up to 1000% multibet boost"],
-      "cons": ["M-Pesa is the only payment method", "Free bet amount not shown upfront"]
+      "pros": [
+        "Free M-Pesa deposits and withdrawals",
+        "Clearly licensed in Kenya",
+        "Up to 1000% multibet boost"
+      ],
+      "cons": [
+        "M-Pesa is the only payment method",
+        "Free bet amount not shown upfront"
+      ]
     },
     {
       "id": "betvibe",
@@ -116,11 +229,33 @@
       "country": "Kenya",
       "currency": "KES",
       "logo": "https://betvibe.co.ke/assets/betvibe-logo-naIfKQxB.webp",
-      "mark": { "bg": "#0B0F14", "parts": [{ "t": "BET", "c": "#3BB8D6" }, { "t": "VIBE", "c": "#E9A23B" }] },
+      "mark": {
+        "bg": "#0B0F14",
+        "parts": [
+          {
+            "t": "BET",
+            "c": "#3BB8D6"
+          },
+          {
+            "t": "VIBE",
+            "c": "#E9A23B"
+          }
+        ]
+      },
       "offer": "100% first deposit match up to KES 5,000",
       "offerNote": "New customers only. T&Cs apply.",
-      "highlights": ["150 free spins on Vibe Casino", "Daily deposit bonus up to KES 20,000", "Cashback Mondays"],
-      "products": ["Sports & live odds", "Aviator & Vibe Jet", "Crash games", "Slots", "Live casino & table games"],
+      "highlights": [
+        "150 free spins on Vibe Casino",
+        "Daily deposit bonus up to KES 20,000",
+        "Cashback Mondays"
+      ],
+      "products": [
+        "Sports & live odds",
+        "Aviator & Vibe Jet",
+        "Crash games",
+        "Slots",
+        "Live casino & table games"
+      ],
       "payments": "Instant M-Pesa deposits and fast KES payouts",
       "minStake": "KES 20",
       "app": "Android app",
@@ -133,8 +268,185 @@
         "The sportsbook covers the Premier League, LaLiga, Serie A, the Bundesliga, the Champions League and more, with live odds. The casino side is a big draw, with Aviator, its own Vibe Jet crash game, local slots such as Matatu Cash and Savanna Gold, live casino and table games, plus a free daily prize wheel.",
         "Deposits are instant through M-Pesa, and there is an Android app. Stakes run from KES 20 to KES 20,000, with a maximum win of KES 25,000 per bet and up to 20 selections on a multibet."
       ],
-      "pros": ["100% first-deposit match", "Free spins and daily deposit bonus", "Strong casino with local games"],
-      "cons": ["Maximum win of KES 25,000 per bet", "Android app only"]
+      "pros": [
+        "100% first-deposit match",
+        "Free spins and daily deposit bonus",
+        "Strong casino with local games"
+      ],
+      "cons": [
+        "Maximum win of KES 25,000 per bet",
+        "Android app only"
+      ]
+    },
+    {
+      "id": "sportpesa",
+      "name": "SportPesa",
+      "url": "https://www.ke.sportpesa.com/en",
+      "country": "Kenya",
+      "currency": "KES",
+      "logo": "",
+      "mark": {
+        "bg": "#1F4255",
+        "parts": [
+          {
+            "t": "Sport",
+            "c": "#FFFFFF"
+          },
+          {
+            "t": "Pesa",
+            "c": "#5BC2E7"
+          }
+        ]
+      },
+      "offer": "Mega Jackpot Pro, Aviator & live betting",
+      "offerNote": "Check SportPesa's promotions page for the current offer. T&Cs apply.",
+      "highlights": [
+        "Mega Jackpot Pro",
+        "Separate sports and casino apps",
+        "M-Pesa paybill 955100"
+      ],
+      "products": [
+        "Sports & live games",
+        "Mega Jackpot Pro",
+        "Aviator",
+        "Casino",
+        "Virtuals",
+        "Goal Rush",
+        "Lucky Numbers"
+      ],
+      "payments": "M-Pesa paybill 955100 or 5212121",
+      "minStake": "",
+      "app": "Sports app, casino app and SP Score app",
+      "licence": "Gambling Regulatory Authority, licence GRAK/2026/BK185751",
+      "operator": "Ithotho (Pty) Ltd, with SportPesa (Pty) Ltd as agent",
+      "rating": null,
+      "summary": "Kenya's most famous betting brand, home of the Mega Jackpot Pro, with dedicated sports and casino apps.",
+      "review": [
+        "SportPesa is the name most Kenyan punters grew up with, and its jackpots are still the headline act. The Mega Jackpot Pro sits alongside everyday football betting, live games, Goal Rush and Lucky Numbers.",
+        "Beyond the sportsbook there is Aviator, a casino and virtual sports. SportPesa runs separate apps for sports and casino, plus the SP Score app for live scores, so you can keep betting and casino play apart.",
+        "Signing up works by SMS, and deposits go through M-Pesa paybill 955100 (with your registered number as the account) or 5212121 (account SPORTPESA). SportPesa's sportsbook is licensed by Kenya's Gambling Regulatory Authority under licence GRAK/2026/BK185751."
+      ],
+      "pros": [
+        "Famous Mega Jackpot Pro",
+        "Clearly licensed in Kenya",
+        "Dedicated sports, casino and scores apps"
+      ],
+      "cons": [
+        "No welcome offer shown on the homepage",
+        "Minimum stake not stated upfront"
+      ]
+    },
+    {
+      "id": "radabet",
+      "name": "Radabet",
+      "url": "https://radabet.co.ke/",
+      "country": "Kenya",
+      "currency": "KES",
+      "logo": "",
+      "mark": {
+        "bg": "#151515",
+        "parts": [
+          {
+            "t": "rada",
+            "c": "#FFFFFF"
+          },
+          {
+            "t": "bet",
+            "c": "#19C37D"
+          }
+        ]
+      },
+      "offer": "Karibu Rada Bonus: 100% on your first deposit",
+      "offerNote": "New customers only. T&Cs apply.",
+      "highlights": [
+        "Deposit from KES 10",
+        "Bets from KES 10",
+        "Withdrawals up to KES 70,000"
+      ],
+      "products": [
+        "Football & 20 more sports",
+        "Live betting",
+        "Aviator",
+        "JetX, FootballX & AviatriX",
+        "Casino",
+        "Virtual leagues"
+      ],
+      "payments": "M-Pesa (STK push or paybill 4966000)",
+      "minStake": "KES 10",
+      "app": "App available",
+      "licence": "Gambling Regulatory Authority, licence PG484230",
+      "operator": "Mobisphere Limited T/A Radabet",
+      "rating": null,
+      "summary": "A licensed Kenyan sportsbook with a 100% first-deposit bonus and some of the lowest minimums around.",
+      "review": [
+        "Radabet welcomes new players with the Karibu Rada Bonus, a 100% match on your first deposit. It is one of the easiest sites to start with: you can deposit from KES 10 and bet from KES 10.",
+        "The sportsbook covers football and about 20 other sports with live in-play betting. Casino fans get Aviator and other crash games such as JetX, FootballX and AviatriX, plus slots and virtual leagues.",
+        "Payments are M-Pesa only: deposit with an STK push or through paybill 4966000 using your phone number, and withdraw back to the same number, from KES 11 up to KES 70,000 per transaction. Radabet is run by Mobisphere Limited and licensed by the Gambling Regulatory Authority (licence PG484230)."
+      ],
+      "pros": [
+        "100% first-deposit bonus",
+        "Very low KES 10 minimums",
+        "Clearly licensed in Kenya"
+      ],
+      "cons": [
+        "M-Pesa is the only payment method",
+        "Bonus cap and terms not shown upfront"
+      ]
+    },
+    {
+      "id": "7bet",
+      "name": "7bet",
+      "url": "https://7bet.ug/",
+      "country": "Uganda",
+      "currency": "UGX",
+      "logo": "",
+      "mark": {
+        "bg": "#0B1F3A",
+        "parts": [
+          {
+            "t": "7",
+            "c": "#19C37D"
+          },
+          {
+            "t": "bet",
+            "c": "#FFFFFF"
+          }
+        ]
+      },
+      "offer": "Sports, live casino & virtuals in Uganda",
+      "offerNote": "Check 7bet's promotions page for the current offer. T&Cs apply.",
+      "highlights": [
+        "Fast mobile money payouts",
+        "Instant deposits",
+        "Live odds"
+      ],
+      "products": [
+        "Sports betting",
+        "Live betting",
+        "Live casino",
+        "Virtuals"
+      ],
+      "payments": "Mobile money",
+      "minStake": "",
+      "app": "",
+      "licence": "",
+      "operator": "",
+      "rating": null,
+      "summary": "A Ugandan sportsbook with live odds, live casino and virtuals, and fast mobile money payouts.",
+      "review": [
+        "7bet is a sportsbook built for Uganda. It offers online sports betting with live odds, a live casino and virtual sports.",
+        "Deposits are instant and payouts go straight to mobile money, which is what most Ugandan punters want from a betting site.",
+        "7bet's site is only open to visitors in Uganda, so check its promotions page from there to see the current welcome offer and terms."
+      ],
+      "pros": [
+        "Built for Ugandan punters",
+        "Fast mobile money payouts",
+        "Live casino and virtuals"
+      ],
+      "cons": [
+        "Uganda only",
+        "Welcome offer and licence details not shown publicly"
+      ]
     }
   ]
 }

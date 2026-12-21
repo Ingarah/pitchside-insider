@@ -18,6 +18,8 @@ Then open http://localhost:3000.
 | `SITE_NAME` | Brand name shown across the site | `Pitchside Insider` |
 | `PORT` | Port to listen on | `3000` |
 | `CACHE_MINUTES` | How long ESPN data is cached before refreshing | `10` |
+| `TIPS_CACHE_MINUTES` | How long betting tips are cached before refreshing | `30` |
+| `SITE_TIMEZONE` / `SITE_TIMEZONE_LABEL` | Time zone for tip kick-off times | `Africa/Nairobi` / `EAT` |
 
 Example: `SITE_URL=https://yoursite.com SITE_NAME="My Football Site" node server.js`
 
@@ -26,6 +28,7 @@ Example: `SITE_URL=https://yoursite.com SITE_NAME="My Football Site" node server
 - `/` homepage: scores ticker, top stories, latest news, a section for each league, and a sidebar
 - `/news`: all news, paged · `/news/premier-league`, `/news/la-liga` and the other leagues: news for one league
 - `/news/<headline>-<id>`: article page with the featured image, summary, "At a glance" facts, related stories and a link to the full story
+- `/tips`: betting tips today: Bet of the Day, top picks, daily accumulator, AI predictions and a graded track record
 - `/scores`: live scores and fixtures (refreshes itself every minute while matches are live)
 - `/sitemap.xml` (with Google News and image tags), `/rss.xml`, `/robots.txt`
 
@@ -38,6 +41,16 @@ Leagues are listed at the top of `lib/espn.js`. Add or remove them there (ESPN c
 - Schema.org `NewsArticle`, `BreadcrumbList`, `CollectionPage` and `WebSite` data
 - A news sitemap for stories from the last 48 hours, with image sitemap entries
 - Lazy-loaded images with fixed sizes (good Core Web Vitals) and server-rendered HTML that search engines can read without JavaScript
+
+## Betting tips
+
+`/tips` (and the Bet of the Day box on the homepage) is built live from three open GitHub sources, refreshed every 30 minutes:
+
+- **[st0jka/superior-tips-predictions-dataset](https://github.com/st0jka/superior-tips-predictions-dataset)** (CC-BY 4.0) for the Bet of the Day, top picks, daily accumulator and 30-day track record. CC-BY requires credit, which the page gives. Don't remove it.
+- **[karidasd/over-under-predictions](https://github.com/karidasd/over-under-predictions)** for AI over/under 2.5 signals.
+- **[karidasd/football-predictions](https://github.com/karidasd/football-predictions)** for AI 1X2, GG/NG and goals predictions.
+
+The two karidasd sections only appear on days those projects publish upcoming matches. "Bet at…" buttons use the first bookmaker in `data/bookmakers.json`.
 
 ## Bookmakers
 
