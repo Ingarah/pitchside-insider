@@ -39,6 +39,17 @@ Leagues are listed at the top of `lib/espn.js`. Add or remove them there (ESPN c
 - A news sitemap for stories from the last 48 hours, with image sitemap entries
 - Lazy-loaded images with fixed sizes (good Core Web Vitals) and server-rendered HTML that search engines can read without JavaScript
 
+## Bookmakers
+
+Featured bookmakers, the comparison page (`/bookmakers`) and each review page (`/bookmakers/<id>`) all come from `data/bookmakers.json`:
+
+- **`url`**: where every Bet Now / Visit button goes. Swap in your affiliate links.
+- **`rating`**: your own score out of 5. Leave it as `null` to hide the stars.
+- **`logo`**: a logo URL, or a file you add to `public/logos/` (e.g. `/logos/odibets.png`). If there's no logo, or it fails to load, a text logo in the brand's colours is shown instead.
+- **`offer`**, **`highlights`**, **`review`**, **`pros`**, **`cons`**: edit them whenever an offer changes.
+
+The order in the file is the order on the site. Changes show up without a restart. Outbound bookmaker links use `rel="sponsored nofollow"`, as Google requires for affiliate links.
+
 ## Adding your own writing ("Our take")
 
 Original writing is what helps a news site rank. Open `data/editorial.json` and add an entry keyed by the number at the end of an article's URL. Your text then appears as an "Our take" section on that story. No restart is needed.

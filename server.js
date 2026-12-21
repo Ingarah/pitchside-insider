@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const espn = require('./lib/espn');
 const view = require('./lib/render');
+const bm = require('./lib/bookmakers');
 
 const PORT = Number(process.env.PORT || 3000);
 const PER_PAGE = 24;
@@ -33,7 +34,14 @@ async function route(req, res) {
 
   if (p === '/') {
     const [news, scores] = await Promise.all([espn.allNews(), espn.allScores()]);
-    return send(res, 200, view.home({ news, scores, leagues }));
+    return send(res, 200, view.home({ news, scores, leagues, bookmakers: bm.all() }));
+  }
+
+  if (p === '/bookmakers') return send(res, 200, view.bookmakersPage({ bookmakers: bm.all(), leagues }), undefined, 300);
+  if (/^\/bookmakers\/[a-z0-9-]+$/.test(p)) {
+    const b = bm.find(p.split('/')[2]);
+    if (!b) return send(res, 404, view.notFound({ leagues }), undefined, 60);
+    return send(res, 200, view.reviewPage({ b, bookmakers: bm.all(), leagues, news: await espn.allNews() }), undefined, 300);
   }
 
   if (p === '/news' || /^\/news\/[a-z0-9-]+$/.test(p)) {
@@ -47,7 +55,7 @@ async function route(req, res) {
       if (!a) return send(res, 404, view.notFound({ leagues }), undefined, 60);
       if (a.slug !== key) { res.writeHead(301, { Location: `/news/${a.slug}` }); return res.end(); }
       const related = (await espn.allNews()).filter(r => r.league.code === a.league.code && r.id !== a.id).slice(0, 6);
-      return send(res, 200, view.article({ a, related, editorial: editorialFor(a.id), leagues }), undefined, 600);
+      return send(res, 200, view.article({ a, related, editorial: editorialFor(a.id), leagues, bookmakers: bm.all() }), undefined, 600);
     }
 
     const all = league ? await espn.leagueNews(league, 50) : await espn.allNews();
@@ -62,7 +70,7 @@ async function route(req, res) {
   }
 
   if (p === '/rss.xml') return send(res, 200, view.rss(await espn.allNews()), 'application/rss+xml; charset=utf-8', 300);
-  if (p === '/sitemap.xml') return send(res, 200, view.sitemap(await espn.allNews(), leagues), 'application/xml; charset=utf-8', 600);
+  if (p === '/sitemap.xml') return send(res, 200, view.sitemap(await espn.allNews(), leagues, bm.all()), 'application/xml; charset=utf-8', 600);
   if (p === '/robots.txt') return send(res, 200, `User-agent: *\nAllow: /\nSitemap: ${view.SITE.url}/sitemap.xml\n`, 'text/plain; charset=utf-8', 86400);
 
   // Static files
