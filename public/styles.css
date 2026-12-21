@@ -297,3 +297,4 @@ img{max-width:100%;height:auto;display:block}
 .mc.is-live .mc-score{color:#C0392B}
 @media (max-width:640px){.mc{flex-basis:172px}.sb-btn{display:none}}
 @media (prefers-reduced-motion:reduce){.scorebar-track{scroll-behavior:auto}.mc-live i{animation:none}.mc:hover{transform:none}}
+.source-line{font-size:13px;color:#5F6B7C;margin:16px 0}.source-line a{color:#5F6B7C;text-decoration:underline}
