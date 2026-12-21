@@ -7,6 +7,9 @@ const espn = require('./lib/espn');
 const view = require('./lib/render');
 const bm = require('./lib/bookmakers');
 const tips = require('./lib/tips');
+const reportsLib = require('./lib/reports');
+const previewsLib = require('./lib/previews');
+const withWriteups = list => list.map(m => ({ m, w: reportsLib.write(m) }));
 
 const PORT = Number(process.env.PORT || 3000);
 const PER_PAGE = 24;
@@ -34,10 +37,25 @@ async function route(req, res) {
   const leagues = espn.LEAGUES;
 
   if (p === '/') {
-    const [news, scores, tipsToday] = await Promise.all([espn.allNews(), espn.allScores(), tips.superiorToday().catch(() => null)]);
-    return send(res, 200, view.home({ news, scores, leagues, bookmakers: bm.all(), tipsToday }));
+    const [news, scores, tipsToday, reps] = await Promise.all([espn.allNews(), espn.allScores(), tips.superiorToday().catch(() => null), reportsLib.reports().catch(() => [])]);
+    return send(res, 200, view.home({ news, scores, leagues, bookmakers: bm.all(), tipsToday, reports: withWriteups(reps.slice(0, 6)) }));
   }
 
+  if (p === '/reports') return send(res, 200, view.reportsHub({ items: withWriteups(await reportsLib.reports()), leagues }), undefined, 300);
+  if (/^\/match\/[a-z0-9-]+-\d+$/.test(p)) {
+    const key = p.split('/')[2];
+    const m = await reportsLib.findReport(key.match(/-(\d+)$/)[1]);
+    if (!m) return send(res, 404, view.notFound({ leagues }), undefined, 60);
+    const url = view.matchUrl(m);
+    if (url !== p) { res.writeHead(301, { Location: url }); return res.end(); }
+    const more = withWriteups((await reportsLib.reports()).filter(x => x.id !== m.id && x.league.code === m.league.code).slice(0, 4));
+    return send(res, 200, view.reportPage({ m, w: reportsLib.write(m), more, bookmakers: bm.all(), leagues }), undefined, 600);
+  }
+  if (/^\/preview\/[a-z0-9-]+$/.test(p)) {
+    const pv = await previewsLib.findPreview(p.split('/')[2]);
+    if (!pv) return send(res, 404, view.notFound({ leagues }), undefined, 60);
+    return send(res, 200, view.previewPage({ p: pv, explain: previewsLib.explain, bookmakers: bm.all(), leagues }), undefined, 300);
+  }
   if (p === '/tips') return send(res, 200, view.tipsPage({ tips: await tips.all(), bookmakers: bm.all(), leagues }), undefined, 300);
   if (p === '/bookmakers') return send(res, 200, view.bookmakersPage({ bookmakers: bm.all(), leagues }), undefined, 300);
   if (/^\/bookmakers\/[a-z0-9-]+$/.test(p)) {
@@ -72,7 +90,7 @@ async function route(req, res) {
   }
 
   if (p === '/rss.xml') return send(res, 200, view.rss(await espn.allNews()), 'application/rss+xml; charset=utf-8', 300);
-  if (p === '/sitemap.xml') return send(res, 200, view.sitemap(await espn.allNews(), leagues, bm.all()), 'application/xml; charset=utf-8', 600);
+  if (p === '/sitemap.xml') return send(res, 200, view.sitemap(await espn.allNews(), leagues, bm.all(), [...(await reportsLib.reports().catch(() => [])).map(view.matchUrl), ...(await previewsLib.previews().catch(() => [])).map(x => '/preview/' + x.slug)]), 'application/xml; charset=utf-8', 600);
   if (p === '/robots.txt') return send(res, 200, `User-agent: *\nAllow: /\nSitemap: ${view.SITE.url}/sitemap.xml\n`, 'text/plain; charset=utf-8', 86400);
 
   // Static files

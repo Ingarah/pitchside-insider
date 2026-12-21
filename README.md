@@ -29,6 +29,8 @@ Example: `SITE_URL=https://yoursite.com SITE_NAME="My Football Site" node server
 - `/news`: all news, paged · `/news/premier-league`, `/news/la-liga` and the other leagues: news for one league
 - `/news/<headline>-<id>`: article page with the featured image, summary, "At a glance" facts, related stories and a link to the full story
 - `/tips`: betting tips today: Bet of the Day, top picks, daily accumulator, AI predictions and a graded track record
+- `/reports` and `/match/<teams>-<id>`: match reports for every finished game from the last 6 days, written by the site from match data (score, goals, cards, stats, venue)
+- `/preview/<teams>-<date>`: a preview page for every match with a tip, with what the pick means, how its odds compare with the model, and team form
 - `/scores`: live scores and fixtures (refreshes itself every minute while matches are live)
 - `/sitemap.xml` (with Google News and image tags), `/rss.xml`, `/robots.txt`
 
