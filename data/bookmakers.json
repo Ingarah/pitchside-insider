@@ -2,6 +2,64 @@
   "_how_to_use": "Edit this file to update bookmakers. Order here = order on the site. 'url' is where the Visit/Bet Now buttons go: replace it with your affiliate link. 'rating' is your own score out of 5 (e.g. 4.5); leave null to hide stars. 'logo' can be a full URL or a file you put in public/logos/ (e.g. /logos/odibets.png); if it is empty or fails to load, the coloured text logo ('mark') is shown. Changes show up without a restart.",
   "bookmakers": [
     {
+      "id": "pamojabet",
+      "name": "PamojaBet",
+      "url": "https://ke.pamojabet.com/",
+      "country": "Kenya",
+      "currency": "KES",
+      "logo": "",
+      "mark": {
+        "bg": "#008751",
+        "parts": [
+          {
+            "t": "Pamoja",
+            "c": "#FFD400",
+            "i": true
+          },
+          {
+            "t": "BET",
+            "c": "#FFFFFF",
+            "i": true
+          }
+        ]
+      },
+      "offer": "New customer free bet + free deposits & withdrawals",
+      "offerNote": "New customers only. T&Cs apply.",
+      "highlights": [
+        "1000% multibet win boost",
+        "30% casino cashback",
+        "KES 50 app download bonus"
+      ],
+      "products": [
+        "Football & 20+ sports",
+        "Live betting & cash out",
+        "Aviator & crash games",
+        "Casino",
+        "Pamoja League virtuals"
+      ],
+      "payments": "M-Pesa (free deposits and withdrawals)",
+      "minStake": "KES 10",
+      "app": "App available (KES 50 download bonus)",
+      "licence": "Gaming Regulatory Authority of Kenya (GRAK), licence PG-0001347",
+      "operator": "Zumandu Limited",
+      "rating": null,
+      "summary": "A licensed Kenyan sportsbook with free M-Pesa transactions, a new-customer free bet and huge multibet boosts.",
+      "review": [
+        "PamojaBet keeps things simple for Kenyan punters: deposits and withdrawals through M-Pesa are free, and new customers get a free bet to start. Multibet fans get a win boost of up to 1000%, plus a stake refund on multibets that narrowly miss, and casino players get 30% cashback.",
+        "The sportsbook covers football and more than 20 other sports with live betting and cash out. There is also Aviator, JetX, Aviatrix and other crash games, a slots lobby, and Pamoja League, a virtual football league with a match every two minutes.",
+        "PamojaBet is run by Zumandu Limited and licensed by the Gaming Regulatory Authority of Kenya (licence PG-0001347). Stakes start at KES 10, and downloading the app earns a KES 50 bonus."
+      ],
+      "pros": [
+        "Free M-Pesa deposits and withdrawals",
+        "Clearly licensed in Kenya",
+        "Up to 1000% multibet boost"
+      ],
+      "cons": [
+        "M-Pesa is the only payment method",
+        "Free bet amount not shown upfront"
+      ]
+    },
+    {
       "id": "mansaplay",
       "name": "Mansaplay",
       "url": "https://zm.mansaplay.com/",
@@ -162,64 +220,6 @@
       ],
       "cons": [
         "No welcome offer shown on the homepage"
-      ]
-    },
-    {
-      "id": "pamojabet",
-      "name": "PamojaBet",
-      "url": "https://ke.pamojabet.com/",
-      "country": "Kenya",
-      "currency": "KES",
-      "logo": "",
-      "mark": {
-        "bg": "#008751",
-        "parts": [
-          {
-            "t": "Pamoja",
-            "c": "#FFD400",
-            "i": true
-          },
-          {
-            "t": "BET",
-            "c": "#FFFFFF",
-            "i": true
-          }
-        ]
-      },
-      "offer": "New customer free bet + free deposits & withdrawals",
-      "offerNote": "New customers only. T&Cs apply.",
-      "highlights": [
-        "1000% multibet win boost",
-        "30% casino cashback",
-        "KES 50 app download bonus"
-      ],
-      "products": [
-        "Football & 20+ sports",
-        "Live betting & cash out",
-        "Aviator & crash games",
-        "Casino",
-        "Pamoja League virtuals"
-      ],
-      "payments": "M-Pesa (free deposits and withdrawals)",
-      "minStake": "KES 10",
-      "app": "App available (KES 50 download bonus)",
-      "licence": "Gaming Regulatory Authority of Kenya (GRAK), licence PG-0001347",
-      "operator": "Zumandu Limited",
-      "rating": null,
-      "summary": "A licensed Kenyan sportsbook with free M-Pesa transactions, a new-customer free bet and huge multibet boosts.",
-      "review": [
-        "PamojaBet keeps things simple for Kenyan punters: deposits and withdrawals through M-Pesa are free, and new customers get a free bet to start. Multibet fans get a win boost of up to 1000%, plus a stake refund on multibets that narrowly miss, and casino players get 30% cashback.",
-        "The sportsbook covers football and more than 20 other sports with live betting and cash out. There is also Aviator, JetX, Aviatrix and other crash games, a slots lobby, and Pamoja League, a virtual football league with a match every two minutes.",
-        "PamojaBet is run by Zumandu Limited and licensed by the Gaming Regulatory Authority of Kenya (licence PG-0001347). Stakes start at KES 10, and downloading the app earns a KES 50 bonus."
-      ],
-      "pros": [
-        "Free M-Pesa deposits and withdrawals",
-        "Clearly licensed in Kenya",
-        "Up to 1000% multibet boost"
-      ],
-      "cons": [
-        "M-Pesa is the only payment method",
-        "Free bet amount not shown upfront"
       ]
     },
     {
