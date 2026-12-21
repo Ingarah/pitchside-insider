@@ -1,0 +1,10 @@
+{
+  "name": "pitchside-insider",
+  "version": "1.0.0",
+  "description": "Football news, scores and predictions site powered by ESPN's public API",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
