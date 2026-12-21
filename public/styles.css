@@ -364,3 +364,6 @@ img{max-width:100%;height:auto;display:block}
 .mr-score{flex-direction:column;gap:4px}
 .mr-nums{display:flex;align-items:center;gap:10px;white-space:nowrap}
 @media (max-width:640px){.mr-nums{gap:6px}.mr-scorers{font-size:12px;gap:8px}}
+.logo img{height:62px;width:auto;display:block;margin:6px 0}
+.foot-logo{height:52px;width:auto;display:block;margin-bottom:6px}
+@media (max-width:640px){.logo img{height:42px}}

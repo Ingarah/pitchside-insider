@@ -15,7 +15,7 @@ const PORT = Number(process.env.PORT || 3000);
 const PER_PAGE = 24;
 const PUBLIC = path.join(__dirname, 'public');
 const EDITORIAL = path.join(__dirname, 'data', 'editorial.json');
-const TYPES = { '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.webp': 'image/webp' };
+const TYPES = { '.jpg': 'image/jpeg', '.webmanifest': 'application/manifest+json', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.webp': 'image/webp' };
 
 function editorialFor(id) {
   try { return JSON.parse(fs.readFileSync(EDITORIAL, 'utf8'))[id] || ''; } catch { return ''; }
